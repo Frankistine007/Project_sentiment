@@ -1,0 +1,84 @@
+rating,review,sentiment_score,sentiment_label,category,category_id
+1,"Great service, very fast delivery!",2,positive,Confusing Positive,2
+3,"Perfect condition, thank you",2,positive,Neutral/Mixed,4
+4,"Delayed by 3 days, not acceptable",-2,negative,Confusing Negative,3
+5,Wrong item delivered,-2,negative,Confusing Negative,3
+3,"Perfect condition, thank you",2,positive,Neutral/Mixed,4
+4,Wrong item delivered,-2,negative,Confusing Negative,3
+5,Package arrived damaged,-2,negative,Confusing Negative,3
+5,Poor customer service response,-1,negative,Confusing Negative,3
+1,"Delayed by 3 days, not acceptable",-2,negative,Natural Negative,1
+5,Driver was very professional,2,positive,Natural Positive,0
+5,Excellent packaging,2,positive,Natural Positive,0
+5,Poor customer service response,-1,negative,Confusing Negative,3
+4,Driver was very professional,2,positive,Natural Positive,0
+5,Late delivery but good quality,1,positive,Natural Positive,0
+3,Late delivery but good quality,1,positive,Neutral/Mixed,4
+5,Wrong item delivered,-2,negative,Confusing Negative,3
+3,Poor customer service response,-1,negative,Neutral/Mixed,4
+3,"Great service, very fast delivery!",2,positive,Neutral/Mixed,4
+3,Driver was very professional,2,positive,Neutral/Mixed,4
+1,Poor customer service response,-1,negative,Natural Negative,1
+5,"Perfect condition, thank you",2,positive,Natural Positive,0
+3,"No complaints, smooth process",2,positive,Neutral/Mixed,4
+5,Driver was very professional,2,positive,Natural Positive,0
+5,Package arrived damaged,-2,negative,Confusing Negative,3
+3,Driver was very professional,2,positive,Neutral/Mixed,4
+3,"Great service, very fast delivery!",2,positive,Neutral/Mixed,4
+5,Wrong item delivered,-2,negative,Confusing Negative,3
+3,Package arrived damaged,-2,negative,Neutral/Mixed,4
+5,Package arrived damaged,-2,negative,Confusing Negative,3
+4,Late delivery but good quality,1,positive,Natural Positive,0
+3,"Great service, very fast delivery!",2,positive,Neutral/Mixed,4
+3,Late delivery but good quality,1,positive,Neutral/Mixed,4
+5,"Delayed by 3 days, not acceptable",-2,negative,Confusing Negative,3
+2,Excellent packaging,2,positive,Confusing Positive,2
+5,Package arrived damaged,-2,negative,Confusing Negative,3
+5,Package arrived damaged,-2,negative,Confusing Negative,3
+5,"Perfect condition, thank you",2,positive,Natural Positive,0
+5,Late delivery but good quality,1,positive,Natural Positive,0
+3,"Perfect condition, thank you",2,positive,Neutral/Mixed,4
+2,Excellent packaging,2,positive,Confusing Positive,2
+5,Late delivery but good quality,1,positive,Natural Positive,0
+1,Excellent packaging,2,positive,Confusing Positive,2
+1,Excellent packaging,2,positive,Confusing Positive,2
+4,"No complaints, smooth process",2,positive,Natural Positive,0
+3,"Great service, very fast delivery!",2,positive,Neutral/Mixed,4
+1,Package arrived damaged,-2,negative,Natural Negative,1
+4,Excellent packaging,2,positive,Natural Positive,0
+1,"No complaints, smooth process",2,positive,Confusing Positive,2
+5,"No complaints, smooth process",2,positive,Natural Positive,0
+3,Excellent packaging,2,positive,Neutral/Mixed,4
+3,Driver was very professional,2,positive,Neutral/Mixed,4
+4,Wrong item delivered,-2,negative,Confusing Negative,3
+5,Wrong item delivered,-2,negative,Confusing Negative,3
+5,"Great service, very fast delivery!",2,positive,Natural Positive,0
+4,"No complaints, smooth process",2,positive,Natural Positive,0
+3,Excellent packaging,2,positive,Neutral/Mixed,4
+1,"Great service, very fast delivery!",2,positive,Confusing Positive,2
+5,Late delivery but good quality,1,positive,Natural Positive,0
+4,Poor customer service response,-1,negative,Confusing Negative,3
+5,"No complaints, smooth process",2,positive,Natural Positive,0
+5,Package arrived damaged,-2,negative,Confusing Negative,3
+4,Driver was very professional,2,positive,Natural Positive,0
+1,"Perfect condition, thank you",2,positive,Confusing Positive,2
+5,"Great service, very fast delivery!",2,positive,Natural Positive,0
+5,"Great service, very fast delivery!",2,positive,Natural Positive,0
+1,"Great service, very fast delivery!",2,positive,Confusing Positive,2
+5,"Great service, very fast delivery!",2,positive,Natural Positive,0
+5,"Delayed by 3 days, not acceptable",-2,negative,Confusing Negative,3
+3,Late delivery but good quality,1,positive,Neutral/Mixed,4
+3,Wrong item delivered,-2,negative,Neutral/Mixed,4
+4,"Perfect condition, thank you",2,positive,Natural Positive,0
+3,Late delivery but good quality,1,positive,Neutral/Mixed,4
+1,Late delivery but good quality,1,positive,Confusing Positive,2
+4,"No complaints, smooth process",2,positive,Natural Positive,0
+3,"No complaints, smooth process",2,positive,Neutral/Mixed,4
+5,"No complaints, smooth process",2,positive,Natural Positive,0
+1,Late delivery but good quality,1,positive,Confusing Positive,2
+2,"No complaints, smooth process",2,positive,Confusing Positive,2
+5,"Perfect condition, thank you",2,positive,Natural Positive,0
+3,Wrong item delivered,-2,negative,Neutral/Mixed,4
+3,"Perfect condition, thank you",2,positive,Neutral/Mixed,4
+5,Poor customer service response,-1,negative,Confusing Negative,3
+4,Late delivery but good quality,1,positive,Natural Positive,0
